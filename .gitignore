@@ -1,0 +1,43 @@
+# Study data and results. Tables, arrays, figures and trained models are ignored in
+# every folder.
+*.csv
+*.tsv
+*.xls*
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.ubj
+*.gz
+*.zip
+*.png
+*.pdf
+*.svg
+**/models/**/*.json
+engineered.json
+mantis.json
+data/
+outputs/
+results/
+figures/
+example/
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.env
+.ipynb_checkpoints/
+
+# Personal settings of editors and AI assistants
+.DS_Store
+.idea/
+.vscode/
+.claude/
+AGENTS.md
+CLAUDE.md
